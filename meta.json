@@ -1,0 +1,122 @@
+{
+ "id": "w214",
+ "repo": "doinhoshihi",
+ "repository": "https://github.com/boku-kai/doinhoshihi",
+ "title": "道因法師碑",
+ "writer": "欧陽通",
+ "script": "楷書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_09.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_09.jpg",
+   "width": 4582,
+   "height": 3494,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_14.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_14.jpg",
+   "width": 4598,
+   "height": 3606,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_05.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_05.jpg",
+   "width": 4606,
+   "height": 3542,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/04.jpg",
+   "thumb": "thumbs/04.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_12.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_12.jpg",
+   "width": 4590,
+   "height": 3566,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/05.jpg",
+   "thumb": "thumbs/05.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_10.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/5/55/%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_10.jpg",
+   "width": 4630,
+   "height": 3550,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/06.jpg",
+   "thumb": "thumbs/06.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_18.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/38/%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_18.jpg",
+   "width": 4638,
+   "height": 3534,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/07.jpg",
+   "thumb": "thumbs/07.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_02.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_02.jpg",
+   "width": 4582,
+   "height": 3526,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  },
+  {
+   "file": "images/08.jpg",
+   "thumb": "thumbs/08.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_15.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/%E5%AE%8B%E6%8B%93_%E5%94%90%E9%81%93%E5%9B%A0%E6%B3%95%E5%B8%AB%E7%A2%91_15.jpg",
+   "width": 4630,
+   "height": 3558,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "115.com",
+   "description": "",
+   "date": "Song dynasty拓"
+  }
+ ],
+ "books": []
+}
